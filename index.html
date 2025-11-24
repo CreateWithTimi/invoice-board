@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelpDesk - Support Ticketing Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar" role="banner">
+      <div class="topbar__container">
+        <div class="topbar__brand">
+          <h1 class="topbar__logo">HelpDesk</h1>
+        </div>
+        <nav class="topbar__nav" role="navigation" aria-label="Main navigation">
+          <a href="#" class="topbar__link topbar__link--active">Tickets</a>
+          <a href="#" class="topbar__link">Inbox</a>
+          <a href="#" class="topbar__link">Knowledge</a>
+        </nav>
+        <div class="topbar__user">
+          <div class="topbar__avatar" aria-hidden="true">T</div>
+          <span class="topbar__name">Timi</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section
+        class="controls-bar"
+        role="search"
+        aria-label="Ticket filters and search"
+      >
+        <div class="controls-bar__container">
+          <div class="controls-bar__group">
+            <label class="controls-bar__label">Status</label>
+            <div class="chip-group" role="group" aria-label="Status filters">
+              <button class="chip chip--active" aria-pressed="true">All</button>
+              <button class="chip" aria-pressed="false">Open</button>
+              <button class="chip" aria-pressed="false">Pending</button>
+              <button class="chip" aria-pressed="false">Closed</button>
+            </div>
+          </div>
+
+          <div class="controls-bar__group">
+            <label class="controls-bar__label">Priority</label>
+            <div class="chip-group" role="group" aria-label="Priority filters">
+              <button class="chip chip--active" aria-pressed="true">All</button>
+              <button class="chip" aria-pressed="false">High</button>
+              <button class="chip" aria-pressed="false">Medium</button>
+              <button class="chip" aria-pressed="false">Low</button>
+            </div>
+          </div>
+
+          <div class="controls-bar__search">
+            <input
+              type="search"
+              class="input input--search"
+              placeholder="Search tickets..."
+              aria-label="Search tickets"
+            />
+          </div>
+        </div>
+      </section>
+
+      <div class="workspace">
+        <section class="ticket-list panel" aria-label="Ticket list">
+          <div class="ticket-list__header">
+            <h2 class="ticket-list__title">Tickets</h2>
+            <span class="ticket-list__count">24 tickets</span>
+          </div>
+
+          <div class="ticket-list__items">
+            <article class="ticket-card is-active" tabindex="0">
+              <div class="ticket-card__header">
+                <span class="badge badge--open">Open</span>
+                <span class="priority priority--high">High</span>
+                <span class="ticket-card__id">#4521</span>
+                <time class="ticket-card__time" datetime="2025-10-18T09:30"
+                  >2h ago</time
+                >
+              </div>
+              <h3 class="ticket-card__subject">
+                Unable to process payment on checkout page
+              </h3>
+              <div class="ticket-card__meta">
+                <span class="ticket-card__meta-item">Sarah Johnson</span>
+                <span class="ticket-card__meta-item">3 replies</span>
+                <span class="ticket-card__meta-item">Assigned to: Alex</span>
+              </div>
+            </article>
+
+            <article class="ticket-card" tabindex="0">
+              <div class="ticket-card__header">
+                <span class="badge badge--pending">Pending</span>
+                <span class="priority priority--medium">Medium</span>
+                <span class="ticket-card__id">#4520</span>
+                <time class="ticket-card__time" datetime="2025-10-18T08:15"
+                  >3h ago</time
+                >
+              </div>
+              <h3 class="ticket-card__subject">
+                Mobile app crashes when uploading images
+              </h3>
+              <div class="ticket-card__meta">
+                <span class="ticket-card__meta-item">Michael Chen</span>
+                <span class="ticket-card__meta-item">5 replies</span>
+                <span class="ticket-card__meta-item">Assigned to: Jordan</span>
+              </div>
+            </article>
+
+            <article class="ticket-card" tabindex="0">
+              <div class="ticket-card__header">
+                <span class="badge badge--open">Open</span>
+                <span class="priority priority--high">High</span>
+                <span class="ticket-card__id">#4519</span>
+                <time class="ticket-card__time" datetime="2025-10-18T07:45"
+                  >4h ago</time
+                >
+              </div>
+              <h3 class="ticket-card__subject">
+                Account dashboard not loading properly
+              </h3>
+              <div class="ticket-card__meta">
+                <span class="ticket-card__meta-item">Emily Rodriguez</span>
+                <span class="ticket-card__meta-item">2 replies</span>
+                <span class="ticket-card__meta-item">Assigned to: Sam</span>
+              </div>
+            </article>
+
+            <article class="ticket-card" tabindex="0">
+              <div class="ticket-card__header">
+                <span class="badge badge--closed">Closed</span>
+                <span class="priority priority--low">Low</span>
+                <span class="ticket-card__id">#4518</span>
+                <time class="ticket-card__time" datetime="2025-10-17T16:20"
+                  >Yesterday</time
+                >
+              </div>
+              <h3 class="ticket-card__subject">
+                Question about billing cycle dates
+              </h3>
+              <div class="ticket-card__meta">
+                <span class="ticket-card__meta-item">David Park</span>
+                <span class="ticket-card__meta-item">4 replies</span>
+                <span class="ticket-card__meta-item">Assigned to: Alex</span>
+              </div>
+            </article>
+
+            <article class="ticket-card" tabindex="0">
+              <div class="ticket-card__header">
+                <span class="badge badge--pending">Pending</span>
+                <span class="priority priority--medium">Medium</span>
+                <span class="ticket-card__id">#4517</span>
+                <time class="ticket-card__time" datetime="2025-10-17T14:10"
+                  >Yesterday</time
+                >
+              </div>
+              <h3 class="ticket-card__subject">
+                Need help integrating API with third-party service
+              </h3>
+              <div class="ticket-card__meta">
+                <span class="ticket-card__meta-item">Lisa Thompson</span>
+                <span class="ticket-card__meta-item">6 replies</span>
+                <span class="ticket-card__meta-item">Assigned to: Jordan</span>
+              </div>
+            </article>
+
+            <article class="ticket-card" tabindex="0">
+              <div class="ticket-card__header">
+                <span class="badge badge--open">Open</span>
+                <span class="priority priority--low">Low</span>
+                <span class="ticket-card__id">#4516</span>
+                <time class="ticket-card__time" datetime="2025-10-17T11:30"
+                  >Yesterday</time
+                >
+              </div>
+              <h3 class="ticket-card__subject">
+                Feature request: Dark mode toggle
+              </h3>
+              <div class="ticket-card__meta">
+                <span class="ticket-card__meta-item">Ryan Martinez</span>
+                <span class="ticket-card__meta-item">1 reply</span>
+                <span class="ticket-card__meta-item">Assigned to: Sam</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="conversation-preview panel"
+          aria-label="Conversation details"
+        >
+          <div class="conversation-preview__header">
+            <div class="conversation-preview__title-group">
+              <h2 class="conversation-preview__title">
+                Unable to process payment on checkout page
+              </h2>
+              <span class="conversation-preview__id">#4521</span>
+            </div>
+
+            <div class="conversation-previews-container">
+              <div class="conversation-preview__badges">
+                <span class="badge badge--open">Open</span>
+                <span class="priority priority--high">High</span>
+              </div>
+              <div class="conversation-preview__tags">
+                <span class="tag">Mobile</span>
+                <span class="tag">Checkout</span>
+                <span class="tag">Payment</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="message-thread">
+            <article class="msg msg--customer">
+              <div class="msg__header">
+                <span class="msg__author">Sarah Johnson</span>
+                <time class="msg__time" datetime="2025-10-18T09:30"
+                  >Today at 9:30 AM</time
+                >
+              </div>
+              <div class="msg__content">
+                <p>
+                  Hi, I'm trying to complete my purchase but the payment page
+                  keeps showing an error message. I've tried three different
+                  credit cards and none of them work. The error says "Payment
+                  processing failed - please try again." This is really urgent
+                  as I need these items by tomorrow.
+                </p>
+              </div>
+            </article>
+
+            <article class="msg msg--agent">
+              <div class="msg__header">
+                <span class="msg__author">Alex (Support Agent)</span>
+                <time class="msg__time" datetime="2025-10-18T09:45"
+                  >Today at 9:45 AM</time
+                >
+              </div>
+              <div class="msg__content">
+                <p>
+                  Hi Sarah, thank you for reaching out. I'm sorry to hear you're
+                  experiencing issues with payment processing. Let me look into
+                  this right away.
+                </p>
+                <p>Can you please share:</p>
+                <ul>
+                  <li>What browser are you using?</li>
+                  <li>Are you on mobile or desktop?</li>
+                  <li>What's the exact error code if any is shown?</li>
+                </ul>
+                <p>In the meantime, I'm checking our payment gateway status.</p>
+              </div>
+            </article>
+
+            <article class="msg msg--customer">
+              <div class="msg__header">
+                <span class="msg__author">Sarah Johnson</span>
+                <time class="msg__time" datetime="2025-10-18T10:15"
+                  >Today at 10:15 AM</time
+                >
+              </div>
+              <div class="msg__content">
+                <p>
+                  I'm using Safari on my iPhone 14. The error code is
+                  "ERR_PAYMENT_503". I've also tried Chrome on my laptop and got
+                  the same error.
+                </p>
+              </div>
+            </article>
+
+            <article class="msg msg--agent">
+              <div class="msg__header">
+                <span class="msg__author">Alex (Support Agent)</span>
+                <time class="msg__time" datetime="2025-10-18T10:30"
+                  >Today at 10:30 AM</time
+                >
+              </div>
+              <div class="msg__content">
+                <p>
+                  Thank you for that information, Sarah. I've identified the
+                  issue - we're experiencing a temporary service disruption with
+                  our payment processor. Our technical team is working on it
+                  right now.
+                </p>
+                <p>
+                  I'm going to escalate this to ensure your order is prioritized
+                  once the system is back up. I'll update you within the next 30
+                  minutes.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="reply-composer">
+            <div class="reply-composer__header">
+              <h3 class="reply-composer__title">Reply</h3>
+              <div class="reply-composer__actions">
+                <select
+                  class="input input--select"
+                  aria-label="Change ticket status"
+                  disabled
+                >
+                  <option>Open</option>
+                  <option>Pending</option>
+                  <option>Closed</option>
+                </select>
+              </div>
+            </div>
+            <textarea
+              class="input input--area"
+              placeholder="Type your message here..."
+              aria-label="Message content"
+              rows="4"
+            ></textarea>
+            <div class="reply-composer__footer">
+              <button class="btn btn--primary">Send Reply</button>
+              <button class="btn btn--ghost">Add Note</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <p class="footer__text">
+        © 2025 Create With Timi — Support Ticketing UI · Frontend Project
+      </p>
+    </footer>
+  </body>
+</html>
